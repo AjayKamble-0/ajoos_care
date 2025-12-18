@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Ajoos_Care</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Ajoos_Care</h1>
+    <p>Book home services or nearest parlour appointments with discounts.</p>
+  </header>
+
+  <main>
+    <section class="search">
+      <h2>Find services</h2>
+      <div class="grid">
+        <div>
+          <label for="city"><strong>City:</strong></label>
+          <input id="city" placeholder="e.g., Hyderabad" />
+        </div>
+        <div>
+          <label for="service"><strong>Service:</strong></label>
+          <select id="service"></select>
+        </div>
+        <div>
+          <label for="mode"><strong>Booking type:</strong></label>
+          <select id="mode">
+            <option value="HOME">Home Service</option>
+            <option value="PARLOUR">Nearest Parlour</option>
+          </select>
+        </div>
+        <div>
+          <label for="date"><strong>Date:</strong></label>
+          <input id="date" type="date" />
+        </div>
+        <div>
+          <label for="time"><strong>Time:</strong></label>
+          <input id="time" type="time" />
+        </div>
+      </div>
+
+      <button id="searchBtn">Search Parlours</button>
+    </section>
+
+    <section class="results">
+      <h2>Available parlours</h2>
+      <div id="parlours"></div>
+    </section>
+
+    <section class="booking">
+      <h2>Confirm booking</h2>
+      <div id="bookingSummary"></div>
+    </section>
+  </main>
+
+  <footer>
+    <small>© 2025 Ajoos_Care</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

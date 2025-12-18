@@ -1,0 +1,41 @@
+### Register a new user
+POST http://localhost:4000/api/auth/register
+Content-Type: application/json
+
+{
+  "name": "Ajju",
+  "email": "ajju@example.com",
+  "password": "123456"
+}
+
+### Login with the same user
+POST http://localhost:4000/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "ajju@example.com",
+  "password": "123456"
+}
+
+### Get all parlours
+GET http://localhost:4000/api/parlours
+
+### Get all services
+GET http://localhost:4000/api/services
+
+### Create a booking (protected route)
+POST http://localhost:4000/api/bookings
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5M2NlOTI4NWVmZjUzYjhkZTRlYWI3MyIsImlhdCI6MTc2NTYwNDYzOSwiZXhwIjoxNzY1NjA4MjM5fQ.vPJZ8F2iZWiwXgK7WOZandpQD1oqRlaP_xYXycyvPkU
+
+{
+ "parlour": "6933aa06762b86239dc0a25c",
+  "service": "6933aa06762b86239dc0a258",
+  "date": "2025-12-13",
+  "time": "10:50 AM",
+  "mode": "ONLINE",
+  "amount": 1200,
+  "status": "CONFIRMED"
+}
+
+
